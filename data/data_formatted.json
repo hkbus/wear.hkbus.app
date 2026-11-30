@@ -33604,12 +33604,11 @@
             },
             "11+1+Central Ferry - Bus Terminus+Central Ferry - Bus Terminus":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Jardine's Lookout (Circular)",
                     "zh":"渣甸山 (循環線)"
@@ -33769,6 +33768,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Loong Fung Terrace, Tai Hang Road",
                     "zh":"龍風臺, 大坑道"
@@ -33966,11 +33966,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Ferry Piers)",
                     "zh":"中環碼頭"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -34632,12 +34632,11 @@
             },
             "11+2+Central Ferry - Bus Terminus+Central Ferry - Bus Terminus":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Jardine's Lookout (Circular)",
                     "zh":"渣甸山 (循環線)"
@@ -34755,6 +34754,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Loong Fung Terrace, Tai Hang Road",
                     "zh":"龍風臺, 大坑道"
@@ -35259,6 +35259,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Canal Road East, Hennessy Road",
                     "zh":"堅拿道東, 軒尼詩道"
@@ -36055,14 +36056,13 @@
             },
             "110+1+SHAU KEI WAN+TSIM SHA TSUI (CIRCULAR)":{
                 "bound":{
-                    "ctb":"O",
+                    "ctb":"OI",
                     "kmb":"O"
                 },
                 "co":[
                     "kmb",
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tsim Sha Tsui (Circular)",
                     "zh":"尖沙咀(循環線)"
@@ -36291,6 +36291,7 @@
                     "kmb",
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tsim Sha Tsui (Mody Road)",
                     "zh":"尖沙咀 (麼地道)"
@@ -36436,6 +36437,7 @@
                     "kmb",
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tsim Sha Tsui (Mody Road)",
                     "zh":"尖沙咀 (麼地道)"
@@ -36511,14 +36513,13 @@
             },
             "110+5+SHAU KEI WAN+TSIM SHA TSUI (CIRCULAR)":{
                 "bound":{
-                    "ctb":"O",
+                    "ctb":"OI",
                     "kmb":"O"
                 },
                 "co":[
                     "kmb",
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tsim Sha Tsui (Circular)",
                     "zh":"尖沙咀(循環線)"
@@ -46843,12 +46844,11 @@
             },
             "12+1+Central Ferry - Discovery Bay Ferry, Man Kwong Street+Central Ferry - Discovery Bay Ferry, Man Kwong Street":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Robinson Road / Park Road (Circular)",
                     "zh":"羅便臣道/柏道 (循環線)"
@@ -47055,11 +47055,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Robinson Road / Park Road",
                     "zh":"羅便臣道/柏道"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -47449,11 +47449,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central Pier 3",
                     "zh":"中環3號碼頭"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -47667,12 +47667,11 @@
             },
             "12+2+Central Ferry - Discovery Bay Ferry, Man Kwong Street+Central Ferry - Discovery Bay Ferry, Man Kwong Street":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Robinson Road / Park Road (Circular)",
                     "zh":"羅便臣道/柏道 (循環線)"
@@ -51089,12 +51088,11 @@
             },
             "14+1+Sai Wan Ho (Grand Promenade)+Sai Wan Ho (Grand Promenade)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Fort (Gate) / Ma Hang (Circular)",
                     "zh":"赤柱炮台 (閘口)/馬坑 (循環線)"
@@ -51245,6 +51243,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Fort, Wong Ma Kok Road",
                     "zh":"赤柱炮台, 黃麻角道"
@@ -51339,6 +51338,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sai Wan Ho (Grand Promenade)",
                     "zh":"西灣河 (嘉亨灣)"
@@ -51416,12 +51416,11 @@
             },
             "14+2+Sai Wan Ho (Grand Promenade)+Sai Wan Ho (Grand Promenade)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Fort (Gate) / Ma Hang (Circular)",
                     "zh":"赤柱炮台 (閘口)/馬坑 (循環線)"
@@ -51521,6 +51520,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Fort, Wong Ma Kok Road",
                     "zh":"赤柱炮台, 黃麻角道"
@@ -51591,6 +51591,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sai Wan Ho (Grand Promenade)",
                     "zh":"西灣河 (嘉亨灣)"
@@ -51645,6 +51646,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Prison, Tung Tau Wan Road",
                     "zh":"赤柱監獄, 東頭灣道"
@@ -51698,6 +51700,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sai Wan Ho (Grand Promenade)",
                     "zh":"西灣河 (嘉亨灣)"
@@ -51760,6 +51763,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Stanley Plaza",
                     "zh":"赤柱廣場"
@@ -63435,12 +63439,11 @@
             },
             "1M+1+Exhibition Centre Station+Exhibition Centre Station":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Happy Valley / Wong Nai Chung Gap (Circular)",
                     "zh":"跑馬地/黃泥涌峽 (循環線)"
@@ -63539,11 +63542,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Happy Valley / Wong Nai Chung Gap",
                     "zh":"跑馬地/黃泥涌峽"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -63585,11 +63588,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Exhibition Centre Station",
                     "zh":"會展站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -68606,11 +68609,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Cruise Terminal",
                     "zh":"啟德郵輪碼頭"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -68649,11 +68652,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Jordan & Tsim Sha Tsui",
                     "zh":"佐敦及尖沙咀"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -68690,12 +68693,11 @@
             },
             "20X+1+Kai Tak Cruise Terminal+Kai Tak Cruise Terminal":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Jordan & Tsim Sha Tsui (Circular)",
                     "zh":"佐敦及尖沙咀 (循環線)"
@@ -74106,12 +74108,11 @@
             },
             "22D+1+Kai Tak - MTR Exit A, Muk On Street+Kai Tak - MTR Exit A, Muk On Street":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Runway Area (Circular)",
                     "zh":"啟德跑道區 (循環線)"
@@ -74231,11 +74232,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Station (Exit A)",
                     "zh":"啟德站 (A 出口)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74267,11 +74268,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Runway Area",
                     "zh":"啟德跑道區"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74367,12 +74368,11 @@
             },
             "22M+1+Kai Tak Cruise Terminal+Kai Tak Cruise Terminal":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"To Kwa Wan (Circular)",
                     "zh":"土瓜灣 (循環線)"
@@ -74458,11 +74458,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"To Kwa Wan",
                     "zh":"土瓜灣"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74573,11 +74573,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Cruise Terminal",
                     "zh":"啟德郵輪碼頭"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74707,12 +74707,11 @@
             },
             "22S+1+Kai Tak - AIRSIDE+Kai Tak - AIRSIDE":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Hospital / Cruise Terminal (Circular)",
                     "zh":"啟德醫院 / 郵輪碼頭 (循環線)"
@@ -74792,11 +74791,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Hospital / Cruise Terminal",
                     "zh":"啟德醫院 / 郵輪碼頭"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74833,11 +74832,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak -AIRSIDE (via Sung Wong Toi Station)",
                     "zh":"啟德-AIRSIDE (經宋皇臺站)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -74923,12 +74922,11 @@
             },
             "22S+2+Kai Tak - AIRSIDE+Kai Tak - AIRSIDE":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak Hospital / Cruise Terminal (Circular)",
                     "zh":"啟德醫院 / 郵輪碼頭 (循環線)"
@@ -83093,11 +83091,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Pier 3/5)",
                     "zh":"中環 (3 / 5 號碼頭)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -83152,6 +83150,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill",
                     "zh":"寶馬山"
@@ -83212,12 +83211,11 @@
             },
             "25+1+Central Ferry - Discovery Bay Ferry, Man Kwong Street+Central Ferry – Cheung Chau & Lamma Island Ferry":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill (Circular)",
                     "zh":"寶馬山 (循環線)"
@@ -83380,12 +83378,11 @@
             },
             "25+2+Central Ferry - Discovery Bay Ferry, Man Kwong Street+Central Ferry – Cheung Chau & Lamma Island Ferry":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill (Circular)",
                     "zh":"寶馬山 (循環線)"
@@ -83469,6 +83466,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Concordia Lutheran School - North Point, Cloud View Road",
                     "zh":"北角協同中學, 雲景道"
@@ -86357,11 +86355,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Exhibition Centre Station",
                     "zh":"會展站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -86409,11 +86407,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill",
                     "zh":"寶馬山"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -86455,12 +86453,11 @@
             },
             "25A+1+Exhibition Centre Station+Exhibition Centre Station":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill (Circular)",
                     "zh":"寶馬山 (循環線)"
@@ -87535,11 +87532,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Lai Tak Tsuen",
                     "zh":"勵德邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -87650,11 +87647,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hollywood Road",
                     "zh":"荷李活道"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -87698,12 +87695,11 @@
             },
             "26+1+Lai Tak Tsuen+Lai Tak Tsuen":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hollywood Road (Circular)",
                     "zh":"荷李活道 (循環線)"
@@ -88555,12 +88551,11 @@
             },
             "26+2+Lai Tak Tsuen+Lai Tak Tsuen":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hollywood Road (Circular)",
                     "zh":"荷李活道 (循環線)"
@@ -97047,15 +97042,15 @@
             },
             "27+1+Braemar Hill+North Point Ferry Pier":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"North Point Ferry Pier (Circular)",
-                    "zh":"北角碼頭 (循環線)"
+                    "en":"North Point Ferry Pier",
+                    "zh":"北角碼頭"
                 },
                 "freq":null,
                 "gtfsId":null,
@@ -97158,6 +97153,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill",
                     "zh":"寶馬山"
@@ -97201,12 +97197,11 @@
             },
             "27+1+North Point Ferry Pier+North Point Ferry Pier":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill (Circular)",
                     "zh":"寶馬山 (循環線)"
@@ -159709,12 +159704,11 @@
             },
             "48+1+Sham Wan+Sham Wan":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah Fu (North) (Circular)",
                     "zh":"華富 (北) (循環線)"
@@ -159876,6 +159870,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah On House Wah Fu Estate, Wah Fu Road",
                     "zh":"華富邨華安樓, 華富道"
@@ -159998,11 +159993,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sham Wan / Ocean Park",
                     "zh":"深灣/海洋公園"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -160037,12 +160032,11 @@
             },
             "48+2+Ocean Park+Ocean Park":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah Fu (North) (Circular)",
                     "zh":"華富 (北) (循環線)"
@@ -160163,15 +160157,15 @@
             },
             "48+3+Sham Wan+Ocean Park":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Ocean Park (Circular)",
-                    "zh":"海洋公園 (循環線)"
+                    "en":"Ocean Park",
+                    "zh":"海洋公園"
                 },
                 "freq":{
                     "288":{
@@ -160233,15 +160227,15 @@
             },
             "48+4+Ocean Park+Sham Wan":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Sham Wan (Circular)",
-                    "zh":"深灣 (循環線)"
+                    "en":"Sham Wan",
+                    "zh":"深灣"
                 },
                 "freq":{
                     "288":{
@@ -165857,7 +165851,7 @@
                         "LR270",
                         "LR280",
                         "LR295",
-                        "LR60",
+                        "LR060",
                         "LR190",
                         "LR180",
                         "LR170",
@@ -166031,7 +166025,7 @@
                         "LR160",
                         "LR170",
                         "LR200",
-                        "LR60",
+                        "LR060",
                         "LR295",
                         "LR280",
                         "LR270",
@@ -169891,14 +169885,14 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
-                        "LR10",
-                        "LR15",
-                        "LR20",
-                        "LR30",
-                        "LR40",
-                        "LR50",
-                        "LR60",
+                        "LR001",
+                        "LR010",
+                        "LR015",
+                        "LR020",
+                        "LR030",
+                        "LR040",
+                        "LR050",
+                        "LR060",
                         "LR295",
                         "LR300",
                         "LR310",
@@ -170025,8 +170019,8 @@
                         "LR212",
                         "LR220",
                         "LR230",
-                        "LR75",
-                        "LR70",
+                        "LR075",
+                        "LR070",
                         "LR295",
                         "LR280",
                         "LR270",
@@ -170034,7 +170028,7 @@
                         "LR260",
                         "LR250",
                         "LR240",
-                        "LR1"
+                        "LR001"
                     ]
                 }
             },
@@ -170060,7 +170054,7 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
+                        "LR001",
                         "LR240",
                         "LR250",
                         "LR260",
@@ -170068,8 +170062,8 @@
                         "LR270",
                         "LR280",
                         "LR295",
-                        "LR70",
-                        "LR75",
+                        "LR070",
+                        "LR075",
                         "LR230",
                         "LR220",
                         "LR212",
@@ -170110,8 +170104,8 @@
                         "LR212",
                         "LR220",
                         "LR230",
-                        "LR75",
-                        "LR70",
+                        "LR075",
+                        "LR070",
                         "LR295",
                         "LR280",
                         "LR270",
@@ -170119,7 +170113,7 @@
                         "LR260",
                         "LR250",
                         "LR240",
-                        "LR1"
+                        "LR001"
                     ]
                 }
             },
@@ -171255,12 +171249,11 @@
             },
             "50M+1+Ching Tin Estate+Ching Tin Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tuen Mun Station (Circular)",
                     "zh":"屯門站 (循環線)"
@@ -171351,6 +171344,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tuen Mun Station",
                     "zh":"屯門站"
@@ -171393,11 +171387,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ching Tin Estate",
                     "zh":"菁田邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -178509,11 +178503,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Pak Shek Kok (Via University Station)",
                     "zh":"白石角 (經大學站)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -178549,11 +178543,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"GO PARK Sai Sha / Sai Sha Residences",
                     "zh":"西沙GO PARK / 西沙灣"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -178587,12 +178581,11 @@
             },
             "582+1+Pak Shek Kok+Pak Shek Kok":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"GO PARK Sai Sha / Sai Sha Residences (Circular)",
                     "zh":"西沙GO PARK / 西沙灣 (循環線)"
@@ -181690,11 +181683,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"South Horizons",
                     "zh":"海怡半島"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -181732,11 +181725,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Shek Pai Wan (via Aberdeen)",
                     "zh":"石排灣 (經香港仔)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -181770,12 +181763,11 @@
             },
             "595+1+South Horizons+South Horizons":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Shek Pai Wan (via Aberdeen) (Circular)",
                     "zh":"石排灣 (經香港仔) (循環線)"
@@ -195989,20 +195981,20 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
-                        "LR10",
-                        "LR15",
-                        "LR20",
-                        "LR30",
-                        "LR40",
-                        "LR50",
+                        "LR001",
+                        "LR010",
+                        "LR015",
+                        "LR020",
+                        "LR030",
+                        "LR040",
+                        "LR050",
                         "LR200",
                         "LR170",
                         "LR212",
                         "LR220",
                         "LR230",
-                        "LR80",
-                        "LR90",
+                        "LR080",
+                        "LR090",
                         "LR100",
                         "LR350",
                         "LR360",
@@ -196052,20 +196044,20 @@
                         "LR360",
                         "LR350",
                         "LR100",
-                        "LR90",
-                        "LR80",
+                        "LR090",
+                        "LR080",
                         "LR230",
                         "LR220",
                         "LR212",
                         "LR170",
                         "LR200",
-                        "LR50",
-                        "LR40",
-                        "LR30",
-                        "LR20",
-                        "LR15",
-                        "LR10",
-                        "LR1"
+                        "LR050",
+                        "LR040",
+                        "LR030",
+                        "LR020",
+                        "LR015",
+                        "LR010",
+                        "LR001"
                     ]
                 }
             },
@@ -196096,8 +196088,8 @@
                 "stops":{
                     "lightRail":[
                         "LR100",
-                        "LR90",
-                        "LR80",
+                        "LR090",
+                        "LR080",
                         "LR230",
                         "LR220",
                         "LR212",
@@ -196856,7 +196848,7 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
+                        "LR001",
                         "LR240",
                         "LR250",
                         "LR260",
@@ -196928,7 +196920,7 @@
                         "LR260",
                         "LR250",
                         "LR240",
-                        "LR1"
+                        "LR001"
                     ]
                 }
             },
@@ -196966,7 +196958,7 @@
                         "LR260",
                         "LR250",
                         "LR240",
-                        "LR1"
+                        "LR001"
                     ]
                 }
             },
@@ -196992,7 +196984,7 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
+                        "LR001",
                         "LR240",
                         "LR250",
                         "LR260",
@@ -197030,13 +197022,13 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
-                        "LR10",
-                        "LR15",
-                        "LR20",
-                        "LR30",
-                        "LR40",
-                        "LR50",
+                        "LR001",
+                        "LR010",
+                        "LR015",
+                        "LR020",
+                        "LR030",
+                        "LR040",
+                        "LR050",
                         "LR200",
                         "LR170",
                         "LR160",
@@ -197100,13 +197092,13 @@
                         "LR160",
                         "LR170",
                         "LR200",
-                        "LR50",
-                        "LR40",
-                        "LR30",
-                        "LR20",
-                        "LR15",
-                        "LR10",
-                        "LR1"
+                        "LR050",
+                        "LR040",
+                        "LR030",
+                        "LR020",
+                        "LR015",
+                        "LR010",
+                        "LR001"
                     ]
                 }
             },
@@ -197141,13 +197133,13 @@
                         "LR160",
                         "LR170",
                         "LR200",
-                        "LR50",
-                        "LR40",
-                        "LR30",
-                        "LR20",
-                        "LR15",
-                        "LR10",
-                        "LR1"
+                        "LR050",
+                        "LR040",
+                        "LR030",
+                        "LR020",
+                        "LR015",
+                        "LR010",
+                        "LR001"
                     ]
                 }
             },
@@ -197173,13 +197165,13 @@
                 "serviceType":"1",
                 "stops":{
                     "lightRail":[
-                        "LR1",
-                        "LR10",
-                        "LR15",
-                        "LR20",
-                        "LR30",
-                        "LR40",
-                        "LR50",
+                        "LR001",
+                        "LR010",
+                        "LR015",
+                        "LR020",
+                        "LR030",
+                        "LR040",
+                        "LR050",
                         "LR200",
                         "LR170",
                         "LR160",
@@ -219936,11 +219928,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mong Kok",
                     "zh":"旺角"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -219968,12 +219960,11 @@
             },
             "701+1+Hoi Lai Estate+Hoi Lai Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mong Kok (Circular)",
                     "zh":"旺角 (循環線)"
@@ -220111,11 +220102,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hoi Lai Estate / Nam Cheong Station",
                     "zh":"海麗邨/南昌站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -220143,12 +220134,11 @@
             },
             "701A+1+Hoi Ying Estate+Hoi Ying Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mong Kok (Circular)",
                     "zh":"旺角 (循環線)"
@@ -220220,15 +220210,15 @@
             },
             "701A+1+Hoi Ying Estate+Mong Kok":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Mong Kok (Circular)",
-                    "zh":"旺角 (循環線)"
+                    "en":"Mong Kok",
+                    "zh":"旺角"
                 },
                 "freq":null,
                 "gtfsId":null,
@@ -220255,15 +220245,15 @@
             },
             "701A+1+Mong Kok+Hoi Ying Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Hoi Ying Estate (Circular)",
-                    "zh":"海盈邨 (循環線)"
+                    "en":"Hoi Ying Estate",
+                    "zh":"海盈邨"
                 },
                 "freq":null,
                 "gtfsId":null,
@@ -220295,11 +220285,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mong Kok",
                     "zh":"旺角"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -220327,12 +220317,11 @@
             },
             "701S+1+Hoi Lai Estate+Hoi Lai Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mong Kok (Circular)",
                     "zh":"旺角 (循環線)"
@@ -220382,11 +220371,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hoi Lai Estate / Nam Cheong Station",
                     "zh":"海麗邨/南昌站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -220419,6 +220408,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Man Lok House Tai Hang Sai Estate, Woh Chai Street",
                     "zh":"大坑西新邨民樂樓, 窩仔街"
@@ -220463,6 +220453,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hoi Lai Estate",
                     "zh":"海麗邨"
@@ -220494,12 +220485,11 @@
             },
             "702+1+Hoi Lai Estate+Hoi Lai Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kowloon Tong (Festival Walk) (Circular)",
                     "zh":"九龍塘 (又一城) (循環線)"
@@ -220971,11 +220961,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Pak Tin (North)",
                     "zh":"白田 (北)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -221015,11 +221005,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hoi Ying Estate",
                     "zh":"海盈邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -221053,12 +221043,11 @@
             },
             "702B+1+Pak Tin (North)+Pak Tin (North)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hoi Ying Estate (Circular)",
                     "zh":"海盈邨 (循環線)"
@@ -221161,12 +221150,11 @@
             },
             "702S+1+Cheung Sha Wan Jockey Club Clinic, Kwong Lee Road+Cheung Sha Wan Jockey Club Clinic, Kwong Lee Road":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Banyan Garden / Fu Cheong Estate (Circular)",
                     "zh":"泓景臺/富昌邨 (循環線)"
@@ -221219,6 +221207,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Cheung Sha Wan Jockey Club Clinic, Kwong Lee Road",
                     "zh":"長沙灣賽馬會診療所, 廣利道"
@@ -221261,11 +221250,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Banyan Garden / Fu Cheong Estate",
                     "zh":"泓景臺/富昌邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -224932,6 +224921,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sai Wan Ho (Grand Promenade)",
                     "zh":"西灣河 (嘉亨灣)"
@@ -225037,6 +225027,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Macao Ferry)",
                     "zh":"中環 (港澳碼頭)"
@@ -225210,12 +225201,11 @@
             },
             "720+1+Sai Wan Ho (Grand Promenade)+Sai Wan Ho (Grand Promenade)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Macao Ferry / Wing Wo Street) (Circular)",
                     "zh":"中環 (港澳碼頭 / 永和街) (循環線)"
@@ -225303,6 +225293,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Sai Wan Ho (Grand Promenade)",
                     "zh":"西灣河 (嘉亨灣)"
@@ -225426,6 +225417,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wing Wo Street, Connaught Road Central",
                     "zh":"永和街, 干諾道中"
@@ -225590,11 +225582,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Taikoo Shing",
                     "zh":"太古城"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -225617,12 +225609,11 @@
             },
             "720P+1+Cityplaza, Taikoo Shing Road+Cityplaza, Taikoo Shing Road":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Wing Wo Street) (Circular)",
                     "zh":"中環 (永和街) (循環線)"
@@ -225688,6 +225679,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Wing Wo Street)",
                     "zh":"中環 (永和街)"
@@ -225774,11 +225766,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Yiu Tung Estate",
                     "zh":"耀東邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -225831,6 +225823,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Ferry Piers)",
                     "zh":"中環碼頭"
@@ -225895,12 +225888,11 @@
             },
             "722+1+Yiu Tung Estate+Yiu Tung Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Ferry Piers) (Circular)",
                     "zh":"中環碼頭 (循環線)"
@@ -226068,12 +226060,11 @@
             },
             "722+2+Yiu Tung Estate+Yiu Tung Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central (Ferry Piers) (Circular)",
                     "zh":"中環碼頭 (循環線)"
@@ -233154,10 +233145,10 @@
                         "LR360",
                         "LR350",
                         "LR100",
-                        "LR90",
-                        "LR80",
-                        "LR75",
-                        "LR70",
+                        "LR090",
+                        "LR080",
+                        "LR075",
+                        "LR070",
                         "LR295",
                         "LR280",
                         "LR270",
@@ -233165,7 +233156,7 @@
                         "LR260",
                         "LR250",
                         "LR240",
-                        "LR1"
+                        "LR001"
                     ]
                 }
             },
@@ -233206,10 +233197,10 @@
                         "LR360",
                         "LR350",
                         "LR100",
-                        "LR90",
-                        "LR80",
-                        "LR75",
-                        "LR70",
+                        "LR090",
+                        "LR080",
+                        "LR075",
+                        "LR070",
                         "LR295",
                         "LR280",
                         "LR275"
@@ -233242,10 +233233,10 @@
                         "LR270",
                         "LR280",
                         "LR295",
-                        "LR70",
-                        "LR75",
-                        "LR80",
-                        "LR90",
+                        "LR070",
+                        "LR075",
+                        "LR080",
+                        "LR090",
                         "LR100",
                         "LR350",
                         "LR360",
@@ -234203,11 +234194,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wong Chuk Hang Station / Shek Pai Wan",
                     "zh":"黃竹坑站/石排灣"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -234311,6 +234302,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Causeway Bay (Pennington Street)",
                     "zh":"銅鑼灣 (邊寧頓街)"
@@ -234359,12 +234351,11 @@
             },
             "76+1+Wong Chuk Hang Station+Wong Chuk Hang Station":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Causeway Bay (Pennington Street) (Circular)",
                     "zh":"銅鑼灣 (邊寧頓街) (循環線)"
@@ -234536,12 +234527,11 @@
             },
             "76+2+Shek Pai Wan+Shek Pai Wan":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Causeway Bay (Pennington Street) (Circular)",
                     "zh":"銅鑼灣 (邊寧頓街) (循環線)"
@@ -234665,6 +234655,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Pennington Street",
                     "zh":"邊寧頓街"
@@ -236663,6 +236654,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wong Chuk Hang",
                     "zh":"黃竹坑"
@@ -236706,12 +236698,11 @@
             },
             "78+1+Wong Chuk Hang (Nam Long Shan)+Wong Chuk Hang (Nam Long Shan)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah Kwai Estate (Circular)",
                     "zh":"華貴邨 (循環線)"
@@ -236846,11 +236837,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah Kwai Estate",
                     "zh":"華貴邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241343,11 +241334,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tseung Kwan O Station",
                     "zh":"將軍澳站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241381,11 +241372,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ngau Tau Kok Station",
                     "zh":"牛頭角站"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241414,12 +241405,11 @@
             },
             "796S+1+Tseung Kwan O Station+Tseung Kwan O Station":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ngau Tau Kok Station (Circular)",
                     "zh":"牛頭角站 (循環線)"
@@ -241471,11 +241461,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"LOHAS Park",
                     "zh":"日出康城"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241517,11 +241507,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hung Hom and To Kwa Wan",
                     "zh":"紅磡及土瓜灣"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241560,12 +241550,11 @@
             },
             "796X+1+LOHAS Park+LOHAS Park":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Hung Hom and To Kwa Wan (Circular)",
                     "zh":"紅磡及土瓜灣 (循環線)"
@@ -241744,11 +241733,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"LOHAS Park / Tseung Kwan O Industrial Estate",
                     "zh":"日出康城/將軍澳工業邨"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -241794,12 +241783,11 @@
             },
             "797+1+LOHAS Park+LOHAS Park":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Kai Tak (Circular)",
                     "zh":"啟德 (循環線)"
@@ -241903,6 +241891,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tseuk Luk Street",
                     "zh":"爵祿街"
@@ -241958,6 +241947,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Tseung Kwan O Industrial Estate",
                     "zh":"將軍澳工業邨"
@@ -253482,6 +253472,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Siu Sai Wan (Island Resort)",
                     "zh":"小西灣 (藍灣半島)"
@@ -253620,11 +253611,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Quarry Bay",
                     "zh":"鰂魚涌"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -253656,12 +253647,11 @@
             },
             "82X+1+Siu Sai Wan (Island Resort)+Siu Sai Wan (Island Resort)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Quarry Bay (Circular)",
                     "zh":"鰂魚涌 (循環線)"
@@ -255371,6 +255361,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Siu Sai Wan (Island Resort)",
                     "zh":"小西灣 (藍灣半島)"
@@ -255721,6 +255712,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"North Point Ferry Pier",
                     "zh":"北角碼頭"
@@ -255783,12 +255775,11 @@
             },
             "85+1+Siu Sai Wan (Island Resort)+Siu Sai Wan (Island Resort)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Braemar Hill / North Point (Circular)",
                     "zh":"寶馬山/北角 (循環線)"
@@ -256047,6 +256038,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Siu Sai Wan (Island Resort)",
                     "zh":"小西灣 (藍灣半島)"
@@ -282815,11 +282807,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wah Fu (Central)",
                     "zh":"華富 (中)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -282853,6 +282845,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Lei Tung Estate",
                     "zh":"利東邨"
@@ -282890,12 +282883,11 @@
             },
             "94A+1+Wah Fu (Central)+Wah Fu (Central)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Lei Tung Estate (Circular)",
                     "zh":"利東邨 (循環線)"
@@ -284659,12 +284651,11 @@
             },
             "95C+1+Ap Lei Chau (Lee King Street)+Ap Lei Chau (Lee King Street)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Chi Fu Fa Yuen (Circular)",
                     "zh":"置富花園 (循環線)"
@@ -284778,11 +284769,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Chi Fu Fa Yuen",
                     "zh":"置富花園"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -284828,11 +284819,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ap Lei Chau Estate / Lee Nam Industrial Area",
                     "zh":"鴨脷洲邨 / 利南工業區"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -284871,12 +284862,11 @@
             },
             "95C+2+Ap Lei Chau Estate+Ap Lei Chau Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Chi Fu Fa Yuen (Circular)",
                     "zh":"置富花園 (循環線)"
@@ -284995,15 +284985,15 @@
             },
             "95C+3+Ap Lei Chau (Lee King Street)+Ap Lei Chau Estate":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Ap Lei Chau Estate (Circular)",
-                    "zh":"鴨脷洲邨 (循環線)"
+                    "en":"Ap Lei Chau Estate",
+                    "zh":"鴨脷洲邨"
                 },
                 "freq":{
                     "319":{
@@ -285063,15 +285053,15 @@
             },
             "95C+4+Ap Lei Chau Estate+Ap Lei Chau (Lee King Street)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Ap Lei Chau (Lee King Street) (Circular)",
-                    "zh":"鴨脷洲 (利景街) (循環線)"
+                    "en":"Ap Lei Chau (Lee King Street)",
+                    "zh":"鴨脷洲 (利景街)"
                 },
                 "freq":{
                     "319":{
@@ -285136,6 +285126,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ap Lei Chau Estate",
                     "zh":"鴨脷洲邨"
@@ -285186,6 +285177,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Ap Lei Chau (Lee King Street)",
                     "zh":"鴨脷洲 (利景街)"
@@ -325603,12 +325595,11 @@
             },
             "H2K+1+Central Ferry - Star Ferry+Central Ferry - Star Ferry":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"West Kowloon Cultural District (Circular)",
                     "zh":"西九文化區 ．落日飛車 (循環線)"
@@ -325659,11 +325650,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"West Kowloon Cultural District",
                     "zh":"西九文化區 ．落日飛車"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -325697,11 +325688,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Central Ferry - Star Ferry",
                     "zh":"中環碼頭-天星小輪 ．落日飛車"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -354862,12 +354853,11 @@
             },
             "N796+1+LOHAS Park+LOHAS Park":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mongkok (via Tsim Sha Tsui) (Circular)",
                     "zh":"旺角 (經尖沙咀) (循環線)"
@@ -354968,11 +354958,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mongkok (via Tsim Sha Tsui)",
                     "zh":"旺角 (經尖沙咀)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -355029,6 +355019,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"LOHAS Park",
                     "zh":"日出康城"
@@ -355100,12 +355091,11 @@
             },
             "N8+1+Citybus Chong Fu Road Garage, Sheung Tat Street+Citybus Chong Fu Road Garage, Sheung Tat Street":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Quarry Bay (Circular)",
                     "zh":"鰂魚涌 (循環線)"
@@ -355191,6 +355181,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Quarry Bay",
                     "zh":"鰂魚涌"
@@ -355242,6 +355233,7 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Citybus Chong Fu Road Garage, Sheung Tat Street",
                     "zh":"城巴創富道車廠, 常達街"
@@ -355295,12 +355287,11 @@
             },
             "N8P+1+Siu Sai Wan (Island Resort)+Siu Sai Wan (Island Resort)":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wan Chai (Harbour Road) (Circular)",
                     "zh":"灣仔 (港灣道) (循環線)"
@@ -355367,11 +355358,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Wan Chai (Harbour Road)",
                     "zh":"灣仔 (港灣道)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -355412,11 +355403,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Siu Sai Wan (Island Resort)",
                     "zh":"小西灣 (藍灣半島)"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -357057,11 +357048,11 @@
                 "co":[
                     "ctb"
                 ],
+                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mongkok /  Nam Cheong",
                     "zh":"旺角 / 南昌"
                 },
-                "fakeRoute":true,
                 "freq":null,
                 "gtfsId":null,
                 "nlbId":null,
@@ -357101,12 +357092,11 @@
             },
             "NA21+1+Hong Kong-Zhuhai-Macao Bridge Hong Kong Port+Hong Kong-Zhuhai-Macao Bridge Hong Kong Port":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
-                "ctbIsCircular":true,
                 "dest":{
                     "en":"Mongkok /  Nam Cheong (Circular)",
                     "zh":"旺角 / 南昌 (循環線)"
@@ -357166,15 +357156,15 @@
             },
             "NA21+1+Mongkok ／  Nam Cheong+Airport ／ HZMB Hong Kong Port":{
                 "bound":{
-                    "ctb":"O"
+                    "ctb":"OI"
                 },
                 "co":[
                     "ctb"
                 ],
                 "ctbIsCircular":true,
                 "dest":{
-                    "en":"Airport / HZMB Hong Kong Port (Circular)",
-                    "zh":"機場 / 港珠澳大橋香港口岸 (循環線)"
+                    "en":"Airport / HZMB Hong Kong Port",
+                    "zh":"機場 / 港珠澳大橋香港口岸"
                 },
                 "freq":null,
                 "gtfsId":null,
@@ -522515,7 +522505,7 @@
                     "zh":"羅湖"
                 }
             },
-            "LR1":{
+            "LR001":{
                 "location":{
                     "lat":22.37271,
                     "lng":113.96712
@@ -522525,7 +522515,7 @@
                     "zh":"屯門碼頭"
                 }
             },
-            "LR10":{
+            "LR010":{
                 "location":{
                     "lat":22.37505,
                     "lng":113.96111
@@ -522533,6 +522523,106 @@
                 "name":{
                     "en":"Melody Garden",
                     "zh":"美樂"
+                }
+            },
+            "LR015":{
+                "location":{
+                    "lat":22.37817,
+                    "lng":113.96166
+                },
+                "name":{
+                    "en":"Butterfly",
+                    "zh":"蝴蝶"
+                }
+            },
+            "LR020":{
+                "location":{
+                    "lat":22.38181,
+                    "lng":113.96342
+                },
+                "name":{
+                    "en":"Light Rail Depot",
+                    "zh":"輕鐵車廠"
+                }
+            },
+            "LR030":{
+                "location":{
+                    "lat":22.38526,
+                    "lng":113.96498
+                },
+                "name":{
+                    "en":"Lung Mun",
+                    "zh":"龍門"
+                }
+            },
+            "LR040":{
+                "location":{
+                    "lat":22.3904,
+                    "lng":113.96696
+                },
+                "name":{
+                    "en":"Tsing Shan Tsuen",
+                    "zh":"青山村"
+                }
+            },
+            "LR050":{
+                "location":{
+                    "lat":22.39434,
+                    "lng":113.9674
+                },
+                "name":{
+                    "en":"Tsing Wun",
+                    "zh":"青雲"
+                }
+            },
+            "LR060":{
+                "location":{
+                    "lat":22.39513,
+                    "lng":113.9689
+                },
+                "name":{
+                    "en":"Kin On",
+                    "zh":"建安"
+                }
+            },
+            "LR070":{
+                "location":{
+                    "lat":22.39738,
+                    "lng":113.97313
+                },
+                "name":{
+                    "en":"Ho Tin",
+                    "zh":"河田"
+                }
+            },
+            "LR075":{
+                "location":{
+                    "lat":22.39993,
+                    "lng":113.97417
+                },
+                "name":{
+                    "en":"Choy Yee Bridge",
+                    "zh":"蔡意橋"
+                }
+            },
+            "LR080":{
+                "location":{
+                    "lat":22.40349,
+                    "lng":113.97589
+                },
+                "name":{
+                    "en":"Affluence",
+                    "zh":"澤豐"
+                }
+            },
+            "LR090":{
+                "location":{
+                    "lat":22.40777,
+                    "lng":113.97715
+                },
+                "name":{
+                    "en":"Tuen Mun Hospital",
+                    "zh":"屯門醫院"
                 }
             },
             "LR100":{
@@ -522585,16 +522675,6 @@
                     "zh":"田景"
                 }
             },
-            "LR15":{
-                "location":{
-                    "lat":22.37817,
-                    "lng":113.96166
-                },
-                "name":{
-                    "en":"Butterfly",
-                    "zh":"蝴蝶"
-                }
-            },
             "LR150":{
                 "location":{
                     "lat":22.40669,
@@ -522643,16 +522723,6 @@
                 "name":{
                     "en":"Shan King (South)",
                     "zh":"山景(南)"
-                }
-            },
-            "LR20":{
-                "location":{
-                    "lat":22.38181,
-                    "lng":113.96342
-                },
-                "name":{
-                    "en":"Light Rail Depot",
-                    "zh":"輕鐵車廠"
                 }
             },
             "LR200":{
@@ -522775,16 +522845,6 @@
                     "zh":"屯門"
                 }
             },
-            "LR30":{
-                "location":{
-                    "lat":22.38526,
-                    "lng":113.96498
-                },
-                "name":{
-                    "en":"Lung Mun",
-                    "zh":"龍門"
-                }
-            },
             "LR300":{
                 "location":{
                     "lat":22.39461,
@@ -522883,16 +522943,6 @@
                 "name":{
                     "en":"Tong Fong Tsuen",
                     "zh":"塘坊村"
-                }
-            },
-            "LR40":{
-                "location":{
-                    "lat":22.3904,
-                    "lng":113.96696
-                },
-                "name":{
-                    "en":"Tsing Shan Tsuen",
-                    "zh":"青山村"
                 }
             },
             "LR400":{
@@ -523015,16 +523065,6 @@
                     "zh":"翠湖"
                 }
             },
-            "LR50":{
-                "location":{
-                    "lat":22.39434,
-                    "lng":113.9674
-                },
-                "name":{
-                    "en":"Tsing Wun",
-                    "zh":"青雲"
-                }
-            },
             "LR500":{
                 "location":{
                     "lat":22.45953,
@@ -523125,16 +523165,6 @@
                     "zh":"大棠路"
                 }
             },
-            "LR60":{
-                "location":{
-                    "lat":22.39513,
-                    "lng":113.9689
-                },
-                "name":{
-                    "en":"Kin On",
-                    "zh":"建安"
-                }
-            },
             "LR600":{
                 "location":{
                     "lat":22.44572,
@@ -523143,46 +523173,6 @@
                 "name":{
                     "en":"Yuen Long",
                     "zh":"元朗"
-                }
-            },
-            "LR70":{
-                "location":{
-                    "lat":22.39738,
-                    "lng":113.97313
-                },
-                "name":{
-                    "en":"Ho Tin",
-                    "zh":"河田"
-                }
-            },
-            "LR75":{
-                "location":{
-                    "lat":22.39993,
-                    "lng":113.97417
-                },
-                "name":{
-                    "en":"Choy Yee Bridge",
-                    "zh":"蔡意橋"
-                }
-            },
-            "LR80":{
-                "location":{
-                    "lat":22.40349,
-                    "lng":113.97589
-                },
-                "name":{
-                    "en":"Affluence",
-                    "zh":"澤豐"
-                }
-            },
-            "LR90":{
-                "location":{
-                    "lat":22.40777,
-                    "lng":113.97715
-                },
-                "name":{
-                    "en":"Tuen Mun Hospital",
-                    "zh":"屯門醫院"
                 }
             },
             "LR920":{
@@ -537072,7 +537062,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "001935":[
@@ -537132,7 +537122,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "001937":[
@@ -537176,7 +537166,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "kmb",
@@ -538408,7 +538398,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR10"
+                    "LR010"
                 ]
             ],
             "002011":[
@@ -538992,7 +538982,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ]
             ],
             "002041":[
@@ -549032,7 +549022,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ]
             ],
             "003195":[
@@ -557418,7 +557408,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR10"
+                    "LR010"
                 ],
                 [
                     "lrtfeeder",
@@ -578400,7 +578390,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "lrtfeeder",
@@ -578426,7 +578416,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR10"
+                    "LR010"
                 ]
             ],
             "20001379":[
@@ -578464,7 +578454,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "20001380":[
@@ -578630,7 +578620,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "20001390":[
@@ -586266,7 +586256,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "20004528":[
@@ -611550,7 +611540,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "20017047":[
@@ -611580,7 +611570,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "20017048":[
@@ -611712,7 +611702,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "20017057":[
@@ -611742,7 +611732,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "20017058":[
@@ -620144,7 +620134,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "ctb",
@@ -625316,7 +625306,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ]
             ],
             "2F3C6668D919E5E4":[
@@ -633856,7 +633846,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "ctb",
@@ -638452,7 +638442,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ]
             ],
             "498AABC05D747933":[
@@ -641400,7 +641390,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "506-D100":[
@@ -641526,7 +641516,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "gmb",
@@ -641604,7 +641594,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ]
             ],
             "506-U020":[
@@ -641622,7 +641612,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR10"
+                    "LR010"
                 ]
             ],
             "506-U030":[
@@ -641656,7 +641646,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "506-U040":[
@@ -641686,7 +641676,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "kmb",
@@ -641724,7 +641714,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "506-U060":[
@@ -659920,7 +659910,7 @@
             "78644FF7E8B7BBA0":[
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "787BD27C926C60F7":[
@@ -664318,7 +664308,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "ctb",
@@ -668352,7 +668342,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "lrtfeeder",
@@ -684196,7 +684186,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "B26245505565A1E0":[
@@ -686572,7 +686562,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "B896D9459B2C84FA":[
@@ -692656,7 +692646,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "C6DEF1AF70EC3375":[
@@ -704812,7 +704802,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "lrtfeeder",
@@ -706750,7 +706740,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "lrtfeeder",
@@ -708606,7 +708596,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "lrtfeeder",
@@ -713244,7 +713234,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "F73D15363D3CA881":[
@@ -720586,7 +720576,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "K52-nD150":[
@@ -720616,7 +720606,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "kmb",
@@ -720654,7 +720644,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "K52-nD170":[
@@ -720994,7 +720984,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "gmb",
@@ -721368,7 +721358,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "K52-nU200":[
@@ -721598,7 +721588,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR15"
+                    "LR015"
                 ]
             ],
             "K52A-D150":[
@@ -721628,7 +721618,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "kmb",
@@ -721666,7 +721656,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "K52A-D170":[
@@ -721970,7 +721960,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ]
             ],
             "K52A-U070":[
@@ -722236,7 +722226,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR1"
+                    "LR001"
                 ],
                 [
                     "gmb",
@@ -722324,7 +722314,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR20"
+                    "LR020"
                 ],
                 [
                     "kmb",
@@ -722362,7 +722352,7 @@
                 ],
                 [
                     "lightRail",
-                    "LR30"
+                    "LR030"
                 ]
             ],
             "K52P-D230":[
@@ -729401,7 +729391,7 @@
                     "20000234"
                 ]
             ],
-            "LR1":[
+            "LR001":[
                 [
                     "ctb",
                     "002040"
@@ -729451,7 +729441,7 @@
                     "K52P-D170"
                 ]
             ],
-            "LR10":[
+            "LR010":[
                 [
                     "kmb",
                     "015AD88813C61900"
@@ -729469,13 +729459,7 @@
                     "506-U020"
                 ]
             ],
-            "LR140":[
-                [
-                    "lrtfeeder",
-                    "K58-D130"
-                ]
-            ],
-            "LR15":[
+            "LR015":[
                 [
                     "ctb",
                     "001934"
@@ -729537,55 +729521,7 @@
                     "20001390"
                 ]
             ],
-            "LR150":[
-                [
-                    "ctb",
-                    "003265"
-                ],
-                [
-                    "gmb",
-                    "20001401"
-                ],
-                [
-                    "gmb",
-                    "20017026"
-                ],
-                [
-                    "kmb",
-                    "692B63F1A1F42D8C"
-                ],
-                [
-                    "kmb",
-                    "7C2F503A3743D32D"
-                ],
-                [
-                    "kmb",
-                    "4CF25CB2C36E36F0"
-                ]
-            ],
-            "LR160":[
-                [
-                    "ctb",
-                    "003266"
-                ],
-                [
-                    "kmb",
-                    "1F6BFDF34BABCE6A"
-                ],
-                [
-                    "gmb",
-                    "20001402"
-                ],
-                [
-                    "kmb",
-                    "F307FDA96A1DF9A2"
-                ],
-                [
-                    "lrtfeeder",
-                    "K58-U110"
-                ]
-            ],
-            "LR20":[
+            "LR020":[
                 [
                     "ctb",
                     "001938"
@@ -729649,6 +729585,90 @@
                 [
                     "lrtfeeder",
                     "K52A-U060"
+                ]
+            ],
+            "LR030":[
+                [
+                    "gmb",
+                    "20017047"
+                ],
+                [
+                    "gmb",
+                    "20017057"
+                ],
+                [
+                    "lrtfeeder",
+                    "506-U050"
+                ],
+                [
+                    "kmb",
+                    "C6D5DEF91CB7B581"
+                ],
+                [
+                    "lrtfeeder",
+                    "K52-nD160"
+                ],
+                [
+                    "lrtfeeder",
+                    "K52A-D160"
+                ],
+                [
+                    "lrtfeeder",
+                    "K52P-D220"
+                ]
+            ],
+            "LR140":[
+                [
+                    "lrtfeeder",
+                    "K58-D130"
+                ]
+            ],
+            "LR150":[
+                [
+                    "ctb",
+                    "003265"
+                ],
+                [
+                    "gmb",
+                    "20001401"
+                ],
+                [
+                    "gmb",
+                    "20017026"
+                ],
+                [
+                    "kmb",
+                    "692B63F1A1F42D8C"
+                ],
+                [
+                    "kmb",
+                    "7C2F503A3743D32D"
+                ],
+                [
+                    "kmb",
+                    "4CF25CB2C36E36F0"
+                ]
+            ],
+            "LR160":[
+                [
+                    "ctb",
+                    "003266"
+                ],
+                [
+                    "kmb",
+                    "1F6BFDF34BABCE6A"
+                ],
+                [
+                    "gmb",
+                    "20001402"
+                ],
+                [
+                    "kmb",
+                    "F307FDA96A1DF9A2"
+                ],
+                [
+                    "lrtfeeder",
+                    "K58-U110"
                 ]
             ],
             "LR200":[
@@ -729957,36 +729977,6 @@
                 [
                     "ctb",
                     "003361"
-                ]
-            ],
-            "LR30":[
-                [
-                    "gmb",
-                    "20017047"
-                ],
-                [
-                    "gmb",
-                    "20017057"
-                ],
-                [
-                    "lrtfeeder",
-                    "506-U050"
-                ],
-                [
-                    "kmb",
-                    "C6D5DEF91CB7B581"
-                ],
-                [
-                    "lrtfeeder",
-                    "K52-nD160"
-                ],
-                [
-                    "lrtfeeder",
-                    "K52A-D160"
-                ],
-                [
-                    "lrtfeeder",
-                    "K52P-D220"
                 ]
             ],
             "LR310":[
